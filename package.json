@@ -1,0 +1,12 @@
+{
+  "name": "tech-talk-website",
+  "version": "1.0.0",
+  "description": "A simple website for a one-day tech talk event.",
+  "main": "generate-schedule.js",
+  "scripts": {
+    "start": "node generate-schedule.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
